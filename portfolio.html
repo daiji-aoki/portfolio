@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="合同会社Taisei 青木大滋 — 機械設計・CAD・金属加工・高精度GNSS現場調査のポートフォリオ" />
+  <title>青木 大滋 | 合同会社Taisei ポートフォリオ</title>
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #1a222d;
+      --line: #2a3544;
+      --text: #e8eef4;
+      --muted: #9aabbc;
+      --accent: #3d9cf0;
+      --gold: #c9a227;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", "Hiragino Sans", "Noto Sans JP", Meiryo, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+    header {
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 1.75rem;
+      margin-bottom: 2rem;
+    }
+    .kicker {
+      color: var(--accent);
+      font-size: 0.82rem;
+      letter-spacing: 0.04em;
+      margin: 0 0 0.5rem;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: 1.75rem;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .tagline {
+      margin: 0 0 1.25rem;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .meta {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+    .meta th, .meta td {
+      border: 1px solid var(--line);
+      padding: 0.45rem 0.7rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    .meta th {
+      width: 7.5rem;
+      background: var(--card);
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .notice {
+      margin: 1.25rem 0 0;
+      padding: 0.85rem 1rem;
+      background: rgba(201, 162, 39, 0.08);
+      border: 1px solid rgba(201, 162, 39, 0.35);
+      border-radius: 8px;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    h2 {
+      margin: 2.25rem 0 0.9rem;
+      font-size: 1.2rem;
+      color: var(--accent);
+      border-left: 3px solid var(--accent);
+      padding-left: 0.65rem;
+    }
+    h3 {
+      margin: 1.35rem 0 0.5rem;
+      font-size: 1.02rem;
+    }
+    p { margin: 0 0 0.85rem; color: var(--muted); }
+    p strong, li strong { color: var(--text); }
+    ul { margin: 0.3rem 0 0.9rem; padding-left: 1.25rem; color: var(--muted); }
+    li { margin-bottom: 0.3rem; }
+    table.data {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 0.5rem 0 1rem;
+      font-size: 0.9rem;
+    }
+    table.data th, table.data td {
+      border: 1px solid var(--line);
+      padding: 0.45rem 0.6rem;
+      text-align: left;
+      vertical-align: top;
+    }
+    table.data th {
+      background: var(--card);
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem 1.15rem;
+      margin: 0.75rem 0;
+    }
+    .card h3 { margin-top: 0; color: var(--text); }
+    .card p:last-child, .card ul:last-child { margin-bottom: 0; }
+    .strengths { counter-reset: s; list-style: none; padding: 0; }
+    .strengths li {
+      position: relative;
+      padding: 0.65rem 0.75rem 0.65rem 2.6rem;
+      margin-bottom: 0.5rem;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--muted);
+    }
+    .strengths li::before {
+      counter-increment: s;
+      content: counter(s);
+      position: absolute;
+      left: 0.7rem;
+      top: 0.7rem;
+      width: 1.4rem;
+      height: 1.4rem;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #0a0e14;
+      font-size: 0.78rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.4rem;
+      text-align: center;
+    }
+    .keywords {
+      color: var(--muted);
+      font-size: 0.88rem;
+      line-height: 1.9;
+    }
+    footer {
+      margin-top: 2.5rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.82rem;
+    }
+    a { color: var(--accent); }
+    @media print {
+      body { background: #fff; color: #111; font-size: 11pt; }
+      .wrap { padding: 0; max-width: none; }
+      h2, .kicker { color: #0b5cab; }
+      p, ul, li, .tagline, .notice, .keywords, footer, table.data td { color: #222; }
+      .meta th, table.data th { background: #f0f2f5; color: #333; }
+      .card, .strengths li { background: #fafafa; border-color: #ccc; }
+      .notice { border-color: #999; background: #f9f6ee; }
+      a { color: #0b5cab; }
+      .strengths li::before { background: #0b5cab; color: #fff; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">合同会社Taisei · Portfolio</p>
+      <h1>青木　大滋</h1>
+      <p class="tagline">機械設計・CAD × 金属加工 × 高精度GNSS現場調査<br />設計から加工・設備・測位まで、現場が分かるエンジニアリング。</p>
+      <table class="meta">
+        <tr><th>氏名</th><td>青木　大滋（アオキ　ダイジ）</td></tr>
+        <tr><th>生年月日</th><td>1961年6月9日</td></tr>
+        <tr><th>所属</th><td>合同会社Taisei（フリーランス中心）</td></tr>
+        <tr><th>連絡</th><td><a href="mailto:daiji.aoki@taiseillc.com">daiji.aoki@taiseillc.com</a> ／ 080-9896-5478</td></tr>
+        <tr><th>所在</th><td>埼玉県秩父市下影森268-2</td></tr>
+        <tr><th>対応</th><td>業務委託・図面・設計・調査システムの開発支援</td></tr>
+      </table>
+      <p class="notice"><strong>守秘：</strong>業務で扱った図面・3Dモデル・現場写真・座標成果の原本は掲載しません。本資料はテキストによる実績説明です。詳細はNDA締結後に対応可能です。</p>
+    </header>
+
+    <h2>1. 自己紹介</h2>
+    <p>合同会社Taiseiの<strong>青木大滋</strong>です。</p>
+    <p>航空自衛隊での航空機整備、長期間の金属加工（自営）、航空機部品の工程設計・整備用ジグ、携帯基地局設計を経て、高速道路関連の設備・図面業務に従事してきました。<strong>作れる設計（DFM）</strong>と、現場で回る図面・設備・測位までを横断できることが強みです。</p>
+    <p>近年は高速道路の現況図・支障移転図・融雪設備に加え、<strong>高精度GNSSの現場調査活用（測点・PPK/PPP・写真台帳）の自社開発</strong>にも取り組んでいます。</p>
+
+    <h2>2. 職歴</h2>
+    <table class="data">
+      <thead>
+        <tr><th>年齢</th><th>西暦（目安）</th><th>形態</th><th>内容</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>19–22</td><td>1980–1983</td><td>航空自衛隊</td><td>F-104 / F-4 / F-15　主に<strong>油圧系統</strong>整備</td></tr>
+        <tr><td>22–42</td><td>1983–2003</td><td><strong>自営</strong></td><td>汎用旋盤・フライス、<strong>NC旋盤・NCフライス</strong></td></tr>
+        <tr><td>42–48</td><td>2003–2009</td><td><strong>山本精機・正社員</strong></td><td><strong>IHI</strong>エンジン部品の工程設計、<strong>ボーイング</strong>整備ジグ、防衛産業部品</td></tr>
+        <tr><td>48–54</td><td>2009–2015</td><td>フリーランス</td><td><strong>ソフトバンク／au</strong>基地局設計、新幹線等<strong>難受信・トンネル</strong>、エリクソン等</td></tr>
+        <tr><td>54–65</td><td>2015–現在</td><td>フリーランス（合同会社Taisei）</td><td>高速道路 <strong>融雪設備</strong>（酢酸・塩水）、<strong>支障移転</strong>図面、CAD・自社開発</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. 得意分野・スキル</h2>
+    <h3>コア</h3>
+    <table class="data">
+      <thead><tr><th>分野</th><th>内容</th></tr></thead>
+      <tbody>
+        <tr><td>金属加工ノウハウ</td><td>汎用／NC、加工を見据えた形状・公差・治具</td></tr>
+        <tr><td>部品・治具設計</td><td>航空機部品工程、整備用ジグ（検査・組立・加工）</td></tr>
+        <tr><td>設備設計</td><td>携帯基地局、高速道路融雪（配管・ポンプ・制御・盤・通信・耐荷重）</td></tr>
+        <tr><td>インフラCAD</td><td>現況図・管理用図面、配管／配線／系統／結線、支障移転</td></tr>
+        <tr><td><strong>高精度GNSS現場調査（自社）</strong></td><td><strong>測点・PPK/PPP・写真台帳</strong>の開発・運用</td></tr>
+        <tr><td>制御</td><td>制御システム・制御プログラム（設備連動）</td></tr>
+      </tbody>
+    </table>
+    <h3>CAD（実務）</h3>
+    <table class="data">
+      <thead><tr><th>ソフト</th><th>主な用途</th></tr></thead>
+      <tbody>
+        <tr><td><strong>AutoCAD</strong></td><td>高速道路図面の本丸（平面・配管・配線・系統・結線等）</td></tr>
+        <tr><td><strong>Inventor</strong></td><td>部品・組立・金物・架台まわりの3D</td></tr>
+        <tr><td><strong>Fusion 360</strong></td><td><strong>自社開発の3D（約5年）</strong></td></tr>
+        <tr><td><strong>Revit</strong></td><td>設備・3D検討</td></tr>
+        <tr><td>Civil 3D</td><td>利用あり（案件により）</td></tr>
+        <tr><td>点群・ReCap／Navisworks</td><td>現況3D・干渉検討の補助</td></tr>
+      </tbody>
+    </table>
+    <h3>その他</h3>
+    <ul>
+      <li>Python／PowerShell 等による業務自動化・測位後処理</li>
+      <li>Raspberry Pi を用いた現場ロガー・基地局実験</li>
+    </ul>
+
+    <h2>4. 代表実績</h2>
+
+    <div class="card">
+      <h3>A. 高速道路インフラ（CAD・設備）</h3>
+      <p><strong>融雪設備</strong><br />設置案・設置方法・システム設計・制御プログラム、配管配線・系統・単線結線・範囲図など。酢酸系・塩水系に対応（御殿場JCT、足柄SIC、相模原IC、新御殿場IC 等）。</p>
+      <p><strong>支障移転・現況図</strong><br />支障移転計画図・図面作成、東京支社管内現況図・管理用図面、各IC／PA周辺の設備図。（甲府中央SIC、外環、梓川橋、三鷹方面 等。詳細図面は非掲載。）</p>
+      <p><strong>使用:</strong> AutoCAD 中心、Inventor／Revit を金物・3D検討で併用。</p>
+    </div>
+
+    <div class="card">
+      <h3>B. 高精度GNSSの現場調査活用（測点・PPK/PPP・写真台帳）— 自社開発</h3>
+      <p>高精度GNSSを、測量図化ではなく<strong>現場調査・設備現況の位置つき記録</strong>に使うための一連を自社開発。</p>
+      <p>ローバーによる観測、後処理（PPK/PPP）、写真との突合による位置つき現況台帳までを対象。本番はローバー単独運用を主とし、基地局は実験用途。</p>
+    </div>
+
+    <div class="card">
+      <h3>C. 航空機・加工・治具</h3>
+      <ul>
+        <li>空自：戦闘機油圧系統の整備</li>
+        <li>自営約20年：汎用／NC による金属加工</li>
+        <li>山本精機：IHIエンジン部品の工程設計、ボーイング整備ジグ、防衛産業部品</li>
+        <li><strong>加工が分かる設計（DFM）</strong>、検査・組立・加工治具</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>D. 携帯基地局</h3>
+      <ul>
+        <li>ソフトバンク／au 基地局の設計</li>
+        <li>新幹線等の難受信地域（トンネル等）</li>
+        <li>エリクソン等ベンダー環境</li>
+      </ul>
+    </div>
+
+    <h2>5. 強み</h2>
+    <ol class="strengths">
+      <li><strong>加工が分かる設計</strong> — 20年超の切削現場 → 作りやすい形状・公差・治具</li>
+      <li><strong>工程と部品を同時に見られる</strong> — 工程設計と部品・ジグの両面</li>
+      <li><strong>インフラ図面と設備の実務</strong> — 現況・支障移転・融雪まで一気通貫</li>
+      <li><strong>測位を現場調査に落とす自社開発</strong> — 測点・PPK/PPP・写真台帳まで自分で組める</li>
+    </ol>
+
+    <h2>6. 提供できる業務イメージ</h2>
+    <ul>
+      <li>部品・治具・架台の3D設計・2D出図（Inventor / Fusion / AutoCAD）</li>
+      <li>高速道路まわりの現況図・設備図・支障移転図の作成・修正</li>
+      <li>融雪等の設備検討（配管・系統・制御まわりの図面・設計支援）</li>
+      <li>高精度GNSSを使った現場調査・位置つき写真台帳の仕組み構築・運用支援</li>
+      <li>加工・治具を踏まえた試作・小ロット向け設計</li>
+    </ul>
+
+    <h2>7. 対応形態</h2>
+    <ul>
+      <li>業務委託・フリーランス</li>
+      <li>守秘義務のある案件は図面サンプル非公開（テキスト実績＋面談で説明）</li>
+      <li>連絡: <a href="mailto:daiji.aoki@taiseillc.com">daiji.aoki@taiseillc.com</a> ／ 080-9896-5478</li>
+    </ul>
+
+    <h2>8. キーワード</h2>
+    <p class="keywords">機械設計 · 部品設計 · 治具 · DFM · 金属加工 · AutoCAD · Inventor · Fusion 360 · Revit · 高速道路 · 支障移転 · 現況図 · 融雪設備 · 設備設計 · 高精度GNSS · PPK · PPP · 現場調査 · 写真台帳 · 測点</p>
+
+    <footer>
+      合同会社Taisei｜青木　大滋｜CADフリーランス ポートフォリオ<br />
+      守秘義務により図面・画像非掲載／テキストのみ
+    </footer>
+  </div>
+</body>
+</html>
